@@ -1,0 +1,37 @@
+name: Refresh Scholar citations
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-scholar-counts
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate the six Scholar records
+        run: python3 scripts/scholar_counts.py "$RUNNER_TEMP/counts.json"
+      - name: Update the standalone counts branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s "$RUNNER_TEMP/counts.json"
+          branch=scholar-counts
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null; then
+            git fetch --depth=1 origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git switch --create "$branch" "origin/$branch"
+          elif [[ $? == 2 ]]; then
+            git switch --orphan "$branch"
+          else
+            exit 1
+          fi
+          cp "$RUNNER_TEMP/counts.json" counts.json
+          git add -- counts.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh Google Scholar counts"
+          git push origin "HEAD:refs/heads/$branch"

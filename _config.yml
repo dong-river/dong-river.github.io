@@ -96,7 +96,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : https://github.com/dong-river
+  github           : dong-river
   google_plus      :
   keybase          :
   instagram        :
@@ -144,6 +144,7 @@ exclude:
   - log
   - node_modules
   - package.json
+  - scripts/scholar_counts.py
   - tmp
   - vendor
 keep_files:
