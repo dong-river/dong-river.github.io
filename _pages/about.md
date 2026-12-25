@@ -36,7 +36,7 @@ redirect_from:
         <path d="M16 21h19M16 27h5"/></svg>
       <div>
         <h3>Human–AI Collaboration</h3>
-        <p>As AI agents become more capable, when should they take the lead and when should they consult us? How well can humans understand and oversee AI output?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
+        <p>As AI agents become increasingly capable, how should they interact and collaborate with humans? How well can humans understand and oversee AI outputs?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
       </div>
     </article>
 
@@ -46,7 +46,7 @@ redirect_from:
         <circle cx="32" cy="34.6" r="2.1" fill="currentColor" stroke="none"/><path d="M32 35v3.5"/></svg>
       <div>
         <h3>Privacy</h3>
-        <p>How can we ensure that such AI systems are deployed in a responsible, safe, and privacy-preserving way?&nbsp;[<a href="https://aclanthology.org/2025.naacl-long.444/">UnDIAL</a>&nbsp;· <a href="https://aclanthology.org/2026.acl-long.2130/">Privacy-R1</a>]</p>
+        <p>How can we ensure that AI systems are deployed in a responsible, safe, and privacy-preserving way?&nbsp;[<a href="https://aclanthology.org/2025.naacl-long.444/">UnDIAL</a>&nbsp;· <a href="https://aclanthology.org/2026.acl-long.2130/">Privacy-R1</a>]</p>
       </div>
     </article>
   </div>
