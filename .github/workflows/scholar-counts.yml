@@ -1,7 +1,7 @@
 name: Refresh Scholar citations
 on:
   schedule:
-    - cron: '23 7 * * *'
+    - cron: '23 19 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,22 +14,36 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Check whether today's six counts are already published
+        id: snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin refs/heads/scholar-counts:refs/remotes/origin/scholar-counts
+          git show origin/scholar-counts:counts.json > "$RUNNER_TEMP/previous.json"
+          python3 - "$RUNNER_TEMP/previous.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from scripts.scholar_counts import PAPERS
+          old = json.loads(Path(sys.argv[1]).read_text())
+          counts = old.get('counts', {})
+          today = datetime.now(timezone.utc).date().isoformat()
+          valid = (old.get('as_of') == today and set(counts) == set(PAPERS.values())
+                   and all(type(n) is int and 0 < n < 100000000 for n in counts.values()))
+          print('current=' + str(valid).lower())
+          PY
       - name: Fetch and validate the six Scholar records
+        if: steps.snapshot.outputs.current == 'false'
         run: python3 scripts/scholar_counts.py "$RUNNER_TEMP/counts.json"
       - name: Update the standalone counts branch
+        if: steps.snapshot.outputs.current == 'false'
         shell: bash
         run: |
           set -euo pipefail
           test -s "$RUNNER_TEMP/counts.json"
           branch=scholar-counts
-          if git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null; then
-            git fetch --depth=1 origin "refs/heads/$branch:refs/remotes/origin/$branch"
-            git switch --create "$branch" "origin/$branch"
-          elif [[ $? == 2 ]]; then
-            git switch --orphan "$branch"
-          else
-            exit 1
-          fi
+          git switch --create "$branch" "origin/$branch"
           cp "$RUNNER_TEMP/counts.json" counts.json
           git add -- counts.json
           if git diff --cached --quiet; then exit 0; fi
