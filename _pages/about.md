@@ -25,7 +25,7 @@ redirect_from:
         <circle cx="10.5" cy="30" r="2.2" fill="currentColor" stroke="none"/></svg>
       <div>
         <h3>User Modeling and Personalization</h3>
-        <p>How can we build personal AI agents that <strong>model</strong> diverse user preferences, <strong>maintain long-term user memory</strong>, and <strong>adapt their behavior to users’ needs</strong>?&nbsp;[<a href="https://aclanthology.org/2024.findings-emnlp.592/">Personalized Judge</a>&nbsp;· <a href="https://arxiv.org/abs/2610.31272">Memory-Aware RM</a>]</p>
+        <p>How can we build personal AI agents that model diverse user preferences, maintain long-term user memory, and adapt their behavior to users’ needs?&nbsp;[<a href="https://aclanthology.org/2024.findings-emnlp.592/">Personalized Judge</a>&nbsp;· <a href="https://arxiv.org/abs/2610.31272">Memory-Aware RM</a>]</p>
       </div>
     </article>
 
