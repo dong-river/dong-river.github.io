@@ -12,22 +12,29 @@ I am a third-year PhD Student in Natural Language Processing at the University o
 
 I work broadly on **human-centered NLP**, with a focus on personalization, human–AI collaboration, user modeling, and privacy. I believe that for AI to benefit society, we must put people at the center of how we design, build, and use it.
 
-1. **User Modeling and Personalization**  
-   How can AI systems develop a nuanced understanding of each person’s preferences, intentions, and needs as these evolve over time?  
-   [Personalized Judge](https://aclanthology.org/2024.findings-emnlp.592/) · [Memory-Aware RM](https://arxiv.org/abs/2610.31272)
-2. **Human–AI Collaboration**  
-   As AI agents become more capable, when should they take the lead and when should they consult us? How can we guide and oversee their work?  
-   [Value of Information](https://aclanthology.org/2026.acl-long.1987/)
-3. **Privacy**  
-   How can we deploy AI systems safely and responsibly while giving people control over the personal information these systems retain and share?  
-   [UnDIAL](https://aclanthology.org/2025.naacl-long.444/) · [Privacy-R1](https://aclanthology.org/2026.acl-long.2130/)
+**User Modeling and Personalization**<br>
+How can AI systems develop a nuanced understanding of each person’s preferences, intentions, and needs as these evolve over time?&nbsp;[[Personalized Judge](https://aclanthology.org/2024.findings-emnlp.592/)&nbsp;· [Memory-Aware RM](https://arxiv.org/abs/2610.31272)]
+{:.research-direction}
+
+**Human–AI Collaboration**<br>
+As AI agents become more capable, when should they take the lead and when should they consult us? How can we guide and oversee their work?&nbsp;[[Value of Information](https://aclanthology.org/2026.acl-long.1987/)]
+{:.research-direction}
+
+**Privacy**<br>
+How can we deploy AI systems safely and responsibly while giving people control over the personal information these systems retain and share?&nbsp;[[UnDIAL](https://aclanthology.org/2025.naacl-long.444/)&nbsp;· [Privacy-R1](https://aclanthology.org/2026.acl-long.2130/)]
+{:.research-direction}
 
 Previously, I earned my bachelor’s and master’s degrees at the University of Pennsylvania, where I was advised by [Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/). I have also interned at Amazon, Roblox, and Sequoia Capital China (Hongshan).
 
 ---
 
 <style>
-.page__content > ol > li > a{white-space:nowrap}
+@media (min-width:57.8125em){
+  #main,.masthead__inner-wrap,.page__footer footer{max-width:1280px}
+  #main > .page{padding-right:0}
+}
+.page__content .research-direction{margin-bottom:.85em}
+.page__content > p:has(~ hr) a{white-space:nowrap}
 .page__content a.paper-author{color:#2e7180;text-decoration:none;white-space:nowrap}
 .page__content a.paper-author strong{color:#333}
 .page__content a.paper-author:hover,.page__content a.paper-author:focus-visible{color:#28778e;text-decoration:underline;text-underline-offset:2px}
