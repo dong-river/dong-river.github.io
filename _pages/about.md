@@ -15,7 +15,7 @@ redirect_from:
 
 <section id="research" aria-labelledby="research-title">
   <div class="section-title"><h2 id="research-title">Research Interest</h2></div>
-  <p class="summary">I mainly work on <strong>human-centered NLP</strong>, with a focus on personalization, human–AI collaboration, user modeling, and privacy.</p>
+  <p class="summary">My research in <strong>human-centered NLP</strong> spans personalization, human–AI collaboration, user modeling, and privacy. I believe that for AGI to truly benefit humanity, it must understand us, and we must be able to understand it.</p>
   <div class="areas">
     <article class="area personalization">
       <svg class="area-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 53v-4c0-7 7-12 19-12s19 5 19 12v4Z" fill="var(--wash)"/>
