@@ -36,7 +36,7 @@ redirect_from:
         <path d="M16 21h19M16 27h5"/></svg>
       <div>
         <h3>Human–AI Collaboration</h3>
-        <p>As AI agents become increasingly capable, how should they interact and collaborate with humans? How well can humans understand and oversee AI outputs?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
+        <p>As AI agents become increasingly capable, how should they interact and collaborate with humans effectively? How well can humans understand and oversee AI outputs?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
       </div>
     </article>
 
