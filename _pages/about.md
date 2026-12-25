@@ -25,7 +25,7 @@ redirect_from:
         <circle cx="10.5" cy="30" r="2.2" fill="currentColor" stroke="none"/></svg>
       <div>
         <h3>User Modeling and Personalization</h3>
-        <p>How can AI systems develop a nuanced understanding of each person’s preferences, intentions, and needs as these evolve over time?&nbsp;[<a href="https://aclanthology.org/2024.findings-emnlp.592/">Personalized Judge</a>&nbsp;· <a href="https://arxiv.org/abs/2610.31272">Memory-Aware RM</a>]</p>
+        <p>How can AI systems develop a nuanced understanding of each person’s preferences, intentions, and needs?&nbsp;[<a href="https://aclanthology.org/2024.findings-emnlp.592/">Personalized Judge</a>&nbsp;· <a href="https://arxiv.org/abs/2610.31272">Memory-Aware RM</a>]</p>
       </div>
     </article>
 
@@ -36,7 +36,7 @@ redirect_from:
         <path d="M16 21h19M16 27h5"/></svg>
       <div>
         <h3>Human–AI Collaboration</h3>
-        <p>As AI agents become more capable, when should they take the lead and when should they consult us? How can we guide and oversee their work?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
+        <p>As AI agents become more capable, when should they take the lead and when should they consult us? How well can humans understand and oversee AI output?&nbsp;[<a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information</a>]</p>
       </div>
     </article>
 
@@ -46,7 +46,7 @@ redirect_from:
         <circle cx="32" cy="34.6" r="2.1" fill="currentColor" stroke="none"/><path d="M32 35v3.5"/></svg>
       <div>
         <h3>Privacy</h3>
-        <p>How can we deploy AI systems safely and responsibly while giving people control over the personal information these systems retain and share?&nbsp;[<a href="https://aclanthology.org/2025.naacl-long.444/">UnDIAL</a>&nbsp;· <a href="https://aclanthology.org/2026.acl-long.2130/">Privacy-R1</a>]</p>
+        <p>How can we ensure that such AI systems are deployed in a responsible, safe, and privacy-preserving way?&nbsp;[<a href="https://aclanthology.org/2025.naacl-long.444/">UnDIAL</a>&nbsp;· <a href="https://aclanthology.org/2026.acl-long.2130/">Privacy-R1</a>]</p>
       </div>
     </article>
   </div>
