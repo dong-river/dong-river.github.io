@@ -67,7 +67,7 @@ redirect_from:
         <h3><a href="https://aclanthology.org/2024.findings-emnlp.592/">Can LLM be a Personalized Judge?<svg class="ref-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></h3>
         <p class="authors">
           <a class="paper-author" href="https://dong-river.github.io/"><strong>Yijiang River Dong</strong></a>,
-          <a class="paper-author" href="https://www.languagesciences.cam.ac.uk/people/tiancheng-hu">Tiancheng Hu</a>,
+          <a class="paper-author" href="https://tiancheng.hu/">Tiancheng Hu</a>,
           <a class="paper-author" href="https://sites.google.com/site/nhcollier/home">Nigel Collier</a>
         </p>
         <div class="metadata">
@@ -90,7 +90,7 @@ redirect_from:
         <h3><a href="https://aclanthology.org/2026.acl-long.1987/">Value of Information: A Framework for Human–Agent Communication<svg class="ref-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></h3>
         <p class="authors">
           <a class="paper-author" href="https://dong-river.github.io/"><strong>Yijiang River Dong</strong></a>,
-          <a class="paper-author" href="https://www.languagesciences.cam.ac.uk/people/tiancheng-hu">Tiancheng Hu</a>,
+          <a class="paper-author" href="https://tiancheng.hu/">Tiancheng Hu</a>,
           <a class="paper-author" href="https://www.zackhui.com/">Zheng Hui</a>,
           <a class="paper-author" href="https://caiqizh.github.io/">Caiqi Zhang</a>,
           <a class="paper-author" href="https://sites.google.com/site/ivanvulic/">Ivan Vulić</a>,
@@ -143,7 +143,7 @@ redirect_from:
           <a class="paper-author" href="https://dong-river.github.io/"><strong>Yijiang River Dong</strong></a>*,
           <a class="paper-author" href="https://zexuehe.github.io/">Zexue He</a>*,
           <a class="paper-author" href="https://www.gov.sot.tum.de/en/soc/team/yu/">Cheng Yu</a>*,
-          <a class="paper-author" href="https://www.languagesciences.cam.ac.uk/people/tiancheng-hu">Tiancheng Hu</a>,
+          <a class="paper-author" href="https://tiancheng.hu/">Tiancheng Hu</a>,
           <a class="paper-author" href="https://michryan.com/">Michael J. Ryan</a>,
           <a class="paper-author" href="https://janbatzner.github.io/">Jan Batzner</a>,
           <a class="paper-author" href="https://www.zackhui.com/">Zheng Hui</a>,
