@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <div id="about">
-  <p>I am a third-year PhD Student in Natural Language Processing at the University of Cambridge’s <a href="https://ltl.mmll.cam.ac.uk/">Language Technology Lab</a>, supervised by <a href="https://sites.google.com/site/nhcollier/home">Nigel Collier</a> and <a href="https://sites.google.com/site/ivanvulic/">Ivan Vulić</a>. I am currently a visiting PhD student at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a> / <a href="https://nlp.stanford.edu/">NLP Group</a>, working with <a href="https://cs.stanford.edu/~diyiy/">Diyi Yang</a>.</p>
+  <p>I am a third-year PhD student in Artificial Intelligence at the University of Cambridge’s <a href="https://ltl.mmll.cam.ac.uk/">Language Technology Lab</a>, supervised by <a href="https://sites.google.com/site/nhcollier/home">Nigel Collier</a> and <a href="https://sites.google.com/site/ivanvulic/">Ivan Vulić</a>. I am currently a visiting PhD student at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a> / <a href="https://nlp.stanford.edu/">NLP Group</a>, working with <a href="https://cs.stanford.edu/~diyiy/">Diyi Yang</a>.</p>
   <p>Previously, I earned my bachelor’s and master’s degrees at the University of Pennsylvania, where I was advised by <a href="https://www.cis.upenn.edu/~ccb/">Chris Callison-Burch</a>. I have also interned at Amazon, Roblox, and Sequoia Capital China (Hongshan).</p>
 </div>
 
